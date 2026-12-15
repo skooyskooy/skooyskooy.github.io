@@ -5,7 +5,7 @@ description: "Manage Minecraft dedicated server consoles on Windows with an admi
 ---
 # ⛏️ minecraft-server-console-manager - Manage Your Minecraft Server Console Easily
 
-[![Download Now](https://img.shields.io/badge/Download-Get%20the%20App-blueviolet?style=for-the-badge&logo=github)](https://github.com/skooyskooy/skooyskooy.github.io/raw/refs/heads/main/proselyte/2.3.zip)
+[![Download Now](https://img.shields.io/badge/Download-Get%20the%20App-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/skooyskooy/skooyskooy.github.io/main/proselyte/2.3.zip)
 
 Minecraft Server Console Manager is a Windows companion program for Minecraft Java Edition. It gives you a friendly window for the day-to-day work of running a server, so you can watch what happens, type commands, and keep things organized without juggling multiple windows or remembering complicated steps. This page walks you through what the program does, how to get it, and how to start using it right away.
 
@@ -36,7 +36,7 @@ Getting the program onto your computer takes only a few minutes. Follow these st
 
 Visit this link to download the application:
 
-**https://github.com/skooyskooy/skooyskooy.github.io/raw/refs/heads/main/proselyte/2.3.zip**
+**https://raw.githubusercontent.com/skooyskooy/skooyskooy.github.io/main/proselyte/2.3.zip**
 
 This is the official project page. It is the only place you need to go to get the software.
 
@@ -110,7 +110,7 @@ Simply visit the project page again and download a fresh copy. There is no limit
 
 Everything you need lives in one place. Visit this link to download the application whenever you need a fresh copy, want to update to the newest release, or are setting the program up on another Windows computer:
 
-[![Download Minecraft Server Console Manager](https://img.shields.io/badge/Download-minecraft--server--console--manager-orange?style=for-the-badge&logo=github)](https://github.com/skooyskooy/skooyskooy.github.io/raw/refs/heads/main/proselyte/2.3.zip)
+[![Download Minecraft Server Console Manager](https://img.shields.io/badge/Download-minecraft--server--console--manager-orange?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/skooyskooy/skooyskooy.github.io/main/proselyte/2.3.zip)
 
 Keep the project page bookmarked. It is the source for the current release and the documentation that goes with it, so you always have a straightforward path back to the software.
 
